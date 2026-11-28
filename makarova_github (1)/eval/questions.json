@@ -1,0 +1,67 @@
+[
+ {
+  "question": "Сколько дней длится ежегодный отпуск?",
+  "file": "reglament_otpuska.docx",
+  "phrase": "28 календарных"
+ },
+ {
+  "question": "За сколько дней нужно подать заявление на отпуск?",
+  "file": "reglament_otpuska.docx",
+  "phrase": "за 14 дней"
+ },
+ {
+  "question": "Можно ли поменять даты отдыха, если я заболел?",
+  "file": "reglament_otpuska.docx",
+  "phrase": "Перенести отпуск"
+ },
+ {
+  "question": "Какой размер суточных в поездке по России?",
+  "file": "instrukciya_komandirovki.docx",
+  "phrase": "700 рублей"
+ },
+ {
+  "question": "Когда сдавать авансовый отчёт?",
+  "file": "instrukciya_komandirovki.docx",
+  "phrase": "Авансовый отчёт"
+ },
+ {
+  "question": "Возместят ли мне такси?",
+  "file": "instrukciya_komandirovki.docx",
+  "phrase": "такси"
+ },
+ {
+  "question": "Какой длины должен быть пароль?",
+  "file": "politika_ib.pdf",
+  "phrase": "12 символов"
+ },
+ {
+  "question": "Что делать, если я потерял рабочий компьютер?",
+  "file": "politika_ib.pdf",
+  "phrase": "утере ноутбука"
+ },
+ {
+  "question": "Можно ли пользоваться своей флешкой?",
+  "file": "politika_ib.pdf",
+  "phrase": "флеш-накопителей"
+ },
+ {
+  "question": "Сколько дней в неделю можно работать из дома?",
+  "file": "reglament_udalenka.pdf",
+  "phrase": "двух удалённых дней"
+ },
+ {
+  "question": "Нужен ли VPN?",
+  "file": "reglament_udalenka.pdf",
+  "phrase": "VPN"
+ },
+ {
+  "question": "Сколько коммерческих предложений нужно собрать?",
+  "file": "instrukciya_zakupki.docx",
+  "phrase": "трёх коммерческих"
+ },
+ {
+  "question": "Кто утверждает очень крупные покупки?",
+  "file": "instrukciya_zakupki.docx",
+  "phrase": "финансовый директор"
+ }
+]
